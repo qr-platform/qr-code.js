@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Some parts of QRCode.js were made by others and keep their own licenses, which are not all MIT. They are
-listed, with their full license texts, in
-[THIRD-PARTY-LICENSES.md](https://github.com/qr-platform/qr-code.js/blob/main/THIRD-PARTY-LICENSES.md).
