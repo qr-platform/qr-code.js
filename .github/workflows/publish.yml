@@ -45,5 +45,3 @@ jobs:
         # Only run this step if check_version determined skip_publish is 'false'
         if: steps.check_version.outputs.skip_publish == 'false'
         run: npm publish
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
