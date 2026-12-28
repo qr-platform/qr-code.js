@@ -204,7 +204,7 @@ writeFileSync('qr-code.svg', await qrCode.serialize())
 Node.js needs a few more packages:
 
 ```bash
-npm install @xmldom/xmldom @undecaf/zbar-wasm image-size jose jimp @resvg/resvg-js file-type
+npm install @xmldom/xmldom @undecaf/zbar-wasm image-size jose jimp image-js @resvg/resvg-js file-type ts-custom-error
 ```
 
 `append()` and `download()` need a browser.

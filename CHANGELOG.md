@@ -8,6 +8,7 @@
 - Logos: an image from a web address is loaded once and is always part of the drawing, also in downloads and when its server does not allow other sites
 - Inner corners: the `square` type is exactly 3 by 3 dots. It was 2.45 dots wide, so the space around it was too wide
 - Borders: a background gradient fills the area inside the border exactly and stays centered on the QR code, also when some sides are off
+- Node.js: `image-js` and `ts-custom-error` are listed as needed packages, so the scan check works after a normal install
 
 ## 0.20.15
 

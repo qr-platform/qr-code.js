@@ -1069,7 +1069,7 @@ qrCode.serialize().then(svgString => {
   ```
   Install manually using npm:
   ```bash
-  npm i @xmldom/xmldom @undecaf/zbar-wasm image-size jose jimp @resvg/resvg-js file-type
+  npm i @xmldom/xmldom @undecaf/zbar-wasm image-size jose jimp image-js @resvg/resvg-js file-type ts-custom-error
   ```
 - **No Canvas/Download**: Methods relying on browser APIs like `append()`, `download()`, or internal canvas generation are not available or behave differently in the Node.js version.
 

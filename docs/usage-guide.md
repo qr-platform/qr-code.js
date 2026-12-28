@@ -453,7 +453,7 @@ To use QRCode.js in a Node.js environment:
     ```
     Install manually using npm:
     ```bash
-    npm i @xmldom/xmldom @undecaf/zbar-wasm image-size jose jimp @resvg/resvg-js file-type
+    npm i @xmldom/xmldom @undecaf/zbar-wasm image-size jose jimp image-js @resvg/resvg-js file-type ts-custom-error
     ```
 
 ---

@@ -32,6 +32,8 @@
     "file-type": "~20.4.1",
     "jose": "~6.0.10",
     "jimp": "~1.6.0",
+    "image-js": "~0.37.0",
+    "ts-custom-error": "~3.3.1",
     "@resvg/resvg-js": "~2.6.2"
   },
   "keywords": [
