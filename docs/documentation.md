@@ -657,7 +657,7 @@ Options for adding decorative borders around the QR code. Borders can be configu
 
 #### `noBorderThickness`
 
-- **Purpose**: Thickness to use for a border side if its decoration is disabled (e.g., text is not shown). Useful for maintaining alignment.
+- **Purpose**: Thickness of a border side that is switched off with `decorations.<side>.disabled`. The side stays visible as a thinner line; use `0` to remove it completely.
 - **Type**: `number`
 - **Default**: `borderOptions.thickness / 4`
 - **Example**:
@@ -768,11 +768,11 @@ Options for adding decorative borders around the QR code. Borders can be configu
 Each decoration object can have these properties:
 - `disabled`: Whether this side's decoration is disabled
 - `enableText`: Whether to enable text on this side
-- `offset`: Positioning offset for the decoration
+- `offset`: Moves the decoration towards the QR code (negative values: towards the edge)
 - `curveAdjustment`: Adjustment for text curve
 - `curveDisabled`: Whether to disable curved text
 - `curveRadius`: Radius of the text curve
-- `type`: Type of decoration (`'text'` or `'image'`)
+- `type`: Type of decoration (`'text'` or `'image'`). An image is centered on its side and fitted to the border thickness
 - `value`: Text content or image URL
 - `style`: Style options for text (font, size, color, etc.)
 
@@ -2406,6 +2406,8 @@ This comprehensive metadata management system enables enterprise-level QR code o
 
 ## License and Support
 
-QRCode.js by QR-Platform is free for personal projects, open-source projects, or general non-commercial use. For commercial use, a license is required.
+QRCode.js by QR-Platform is free and open source under the [MIT license](https://github.com/qr-platform/qr-code.js/blob/main/LICENSE.md), also for commercial projects.
 
-See the full license at [LICENSE.md](https://github.com/qr-platform/qr-code.js/blob/main/LICENSE.md) for more information. For commercial licenses, including full source code and support, contact [qr.platform.com@gmail.com](mailto:qr.platform.com@gmail.com).
+It is based on [qr-code-styling](https://github.com/kozakdenys/qr-code-styling) by Denys Kozak and its [Liquid-JS version](https://github.com/Liquid-JS/qr-code-styling), and on [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) by Kazuhiko Arase. The scan check uses [ZXing](https://github.com/zxing-js/library) (Apache-2.0) and [ZBar](https://github.com/undecaf/zbar-wasm) (LGPL-2.1-or-later). See [THIRD-PARTY-LICENSES.md](https://github.com/qr-platform/qr-code.js/blob/main/THIRD-PARTY-LICENSES.md) for all of them and their licenses.
+
+Questions? Open an [issue](https://github.com/qr-platform/qr-code.js/issues) or contact [qr.platform.com@gmail.com](mailto:qr.platform.com@gmail.com).

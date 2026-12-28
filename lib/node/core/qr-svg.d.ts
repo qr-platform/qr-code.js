@@ -1,7 +1,7 @@
 import { Position } from '~/plugins/QRBorderHelpers';
 import { QRCodeMinimal } from '~/lib/qrcode/QRCodeMinimal';
 import { Gradient } from '../utils/gradient';
-import { BorderOptions, Options } from '../utils/options';
+import { Options } from '../utils/options';
 type QRSVGOptions = Pick<Options, 'width' | 'height' | 'isResponsive' | 'margin' | 'document' | 'imageTools' | 'image' | 'imageOptions' | 'dotsOptions' | 'cornersDotOptions' | 'cornersSquareOptions' | 'backgroundOptions' | 'borderOptions' | 'shape' | 'scale' | 'verticalOffset' | 'horizontalOffset' | 'offset'> & {
     width: number;
     height: number;
@@ -56,16 +56,19 @@ export declare class QRSVG {
     drawBackgroundForBorder(padding: number, baseRadius: number): SVGElement | undefined;
     drawDots(filter?: (i: number, j: number) => boolean): void;
     drawCorners(): void;
-    drawImage({ width, height, count, dotSize, radius }: {
+    /** Always gives a data URL: from the image itself, through the proxy, or the fallback image. */
+    private loadImage;
+    drawImage({ width, height, count, dotSize, radius, imageDataUrl }: {
         width: number;
         height: number;
         count: number;
         dotSize: number;
         radius?: string | number;
+        /** The image itself. An address would be missing in downloads, because pictures load nothing. */
+        imageDataUrl: string;
     }): Promise<void>;
-    createColor({ options, borderOptions, color, additionalRotation, x, y, height, width, name, returnSVGGroup, clipPathId }: {
+    createColor({ options, color, additionalRotation, x, y, height, width, name, returnSVGGroup, clipPathId }: {
         options?: Gradient;
-        borderOptions?: BorderOptions;
         color?: string;
         additionalRotation: number;
         x: number;

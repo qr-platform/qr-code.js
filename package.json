@@ -1,6 +1,6 @@
 {
   "name": "@qr-platform/qr-code.js",
-  "version": "0.20.14",
+  "version": "0.20.16",
   "description": "QRCode.js is a professional JavaScript/TypeScript library for creating customized QR codes, offering a blend of simplicity and sophistication. With versatile styling options—dot shapes, colors, gradients, embedded images, borders, and text—it enables you to design unique, visually appealing QR codes that work flawlessly with standard scanners. QRCode.js is part of QR-Platform: All-in-One QR Codes Management Solution.",
   "type": "module",
   "main": "./lib/node.js",
@@ -19,6 +19,12 @@
       "require": "./lib/node.js"
     }
   },
+  "files": [
+    "lib",
+    "docs/*.md",
+    "CHANGELOG.md",
+    "THIRD-PARTY-LICENSES.md"
+  ],
   "peerDependencies": {
     "@xmldom/xmldom": "~0.9.8",
     "@undecaf/zbar-wasm": "~0.11.0",
@@ -68,7 +74,7 @@
     "professional-qr-code"
   ],
   "author": "QR-Platform <contact@qr-platform.com>",
-  "license": "SEE LICENSE.md",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/qr-platform/qr-code.js/issues"
   },

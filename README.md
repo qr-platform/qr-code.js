@@ -1,180 +1,227 @@
-# QRCode.js - Simple, Beautiful, Reliable
+<p align="center">
+  <a href="https://qr-platform.github.io/qr-code.js/docs/examples.html">
+    <img src="https://raw.githubusercontent.com/qr-platform/qr-code.js/main/docs/modern-qr-studio.gif" alt="Modern QR Studio, an app made with QRCode.js, trying out frames, shapes and logos on a QR code" width="100%">
+  </a>
+</p>
 
-[![npm version](https://badge.fury.io/js/%40qr-platform%2Fqr-code.js.svg)](https://badge.fury.io/js/%40qr-platform%2Fqr-code.js)
+<h1 align="center">QRCode.js</h1>
 
-<!-- Add other badges like build status, coverage, etc. if available -->
+<p align="center">
+  <strong>Beautiful QR codes that scan, for the browser and Node.js.</strong><br>
+  Shapes, colors, gradients, logos and frames with text,<br>
+  drawn as a sharp SVG from one small set of options.
+</p>
 
-## Create Beautiful, Reliable QR Codes with Ease
+<p align="center">
+  <a href="https://www.npmjs.com/package/@qr-platform/qr-code.js"><img src="https://img.shields.io/npm/v/%40qr-platform%2Fqr-code.js?color=2563eb&label=npm" alt="Version on npm"></a>
+  <a href="https://github.com/qr-platform/qr-code.js/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-16a34a" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/types-TypeScript-3178c6" alt="TypeScript types included">
+</p>
 
-QRCode.js is a professional JavaScript/TypeScript library for creating customized QR codes, offering a blend of simplicity and sophistication. With versatile styling options—dot shapes, colors, gradients, embedded images, borders, and text—it enables you to design unique, visually appealing QR codes that work flawlessly with standard scanners. QRCode.js is part of [QR-Platform](https://www.qr-platform.com): All-in-One QR Codes Management Solution.
+<p align="center">
+  <a href="#install"><strong>Install</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://qr-platform.github.io/qr-code.js/docs/documentation.html">Documentation</a>
+  &nbsp;·&nbsp;
+  <a href="https://qr-platform.github.io/qr-code.js/docs/examples.html">Examples</a>
+  &nbsp;·&nbsp;
+  <a href="https://qr-platform.github.io/qr-code.js/docs/api-reference-guide.html">API reference</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/qr-platform/qr-code.js/releases">Release notes</a>
+</p>
 
-<!-- ![QR Code Styling Example](https://raw.githubusercontent.com/qr-platform/qr-code.js/main/src/assets/qr-styling.png) Placeholder: Replace with an actual representative image URL if available -->
+<p align="center">
+  <sub>Free for commercial use &nbsp;·&nbsp; SVG, PNG, JPEG and WebP &nbsp;·&nbsp; Built-in scan check &nbsp;·&nbsp; Works on the server too</sub>
+</p>
 
-## ✨ Features
-*   **Core QR Code Generation**: Encode any text, URL, or data.
-*   **Highly Customizable:** Control dot shapes, colors, sizes, corner styles, and background.
-*   **Gradients:** Apply linear or radial gradients to dots, corners, and backgrounds.
-*   **Image Embedding:** Embed logos or other images in the center, as an overlay, or as a background. Control image precedence with global `QRCodeJs.setImage()` or builder `useImage()`, both supporting an `override` option.
-*   **Borders:** Add basic borders or advanced, customizable borders with text/images. Control text precedence with `QRCodeJs.setText()` or builder `useText()`, both supporting an `override` option.
-*   **Flexible Border Configuration:** Set global border defaults (`setBorder`/`setBorderId`) or use the builder pattern (`useBorder`/`useBorderId`) for instance-specific borders.
-*   **Templates & Styles**: Use predefined templates and styles, or create your own for consistent branding. Apply them globally with `QRCodeJs.setTemplate()` / `QRCodeJs.setStyle()` or per-instance with the builder's `useTemplate()` / `useStyle()`.
-*   **Comprehensive Configuration:**
-    *   Use `QRCodeJs.setData()`, `QRCodeJs.setOptions()`, and `QRCodeJs.setSettings()` for powerful global default configurations, with `override` options for strong precedence.
-    *   Employ the builder pattern's `useData()`, `useOptions()`, and `useSettings()` for instance-specific comprehensive setups, also with `override` capabilities. `useSettings()` resets prior builder steps to establish a new baseline.
-*   **Flexible Output:** Generate QR codes as SVG elements in the browser or SVG strings in Node.js.
-*   **Download Options:** Download QR codes as SVG, PNG, JPEG, or WEBP.
-*   **TypeScript Support:** Fully typed for a better development experience.
-*   **Node.js Compatible:** Works seamlessly in server-side environments.
-*   **Responsive:** Option to make SVG output responsive to container size.
-*   **Scan Validation:** Verify the scannability of generated QR codes.
+<p align="center">
+  <sub>Shown above: Modern QR Studio, made with QRCode.js.</sub>
+</p>
 
-## 🚀 Installation
+---
 
+## What you can make
 
-#### NPM ⤵️
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/qr-platform/qr-code.js/main/docs/images/gradient.svg" width="180" alt="QR code with a purple to pink gradient"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/qr-platform/qr-code.js/main/docs/images/frame.svg" width="180" alt="QR code in a blue frame that says Scan me"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/qr-platform/qr-code.js/main/docs/images/logo.svg" width="180" alt="QR code with a heart in the middle"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/qr-platform/qr-code.js/main/docs/images/circle.svg" width="180" alt="Round QR code with text along its green frame"></td>
+  </tr>
+  <tr>
+    <td align="center">Gradients</td>
+    <td align="center">Frames with text</td>
+    <td align="center">Logos</td>
+    <td align="center">Round codes</td>
+  </tr>
+</table>
+
+All four are made with this library, and all four scan.
+
+## Install
 
 ```bash
 npm install @qr-platform/qr-code.js
 ```
 
-#### YARN ⤵️
-```bash
-yarn add @qr-platform/qr-code.js
+It also works with `yarn add` and `pnpm add`. For Node.js, see [On the server](#on-the-server).
+
+## Your first QR code
+
+```js
+import { QRCodeJs } from '@qr-platform/qr-code.js'
+
+const qrCode = new QRCodeJs({ data: 'https://example.com' })
+
+qrCode.append(document.getElementById('qr-container'))
 ```
-#### PNPM ⤵️
-```bash
-pnpm add @qr-platform/qr-code.js
-```
 
-## 💡 Basic Usage
+Now give it some style:
 
-```typescript
-import { QRCodeJs } from '@qr-platform/qr-code.js';
-
-const qrCode = new QRCodeJs({ data: 'https://example.com' });
-qrCode.append(document.getElementById('qr-container'));
-
-```
-#### or
-
-```typescript
-import { QRCodeJs, Options } from '@qr-platform/qr-code.js';
-
-// 1. Define options (only 'data' is required)
-const options: Options = {
+```js
+const qrCode = new QRCodeJs({
   data: 'https://example.com',
-  width: 300,       // Fixed 300px width
-  height: 300,      // Fixed 300px height
   dotsOptions: {
-    color: '#007bff', // Blue dots
-    type: 'rounded'   // Use rounded dots
+    type: 'extra-rounded',
+    gradient: {
+      type: 'linear',
+      rotation: 0.8,
+      colorStops: [
+        { offset: 0, color: '#6d28d9' },
+        { offset: 1, color: '#db2777' }
+      ]
+    }
   },
-  backgroundOptions: {
-    color: '#ffffff' // White background
-  }
-};
-
-// 2. Create QR Code instance
-const qrCode = new QRCodeJs(options);
-
-// 3. Append to a container element (in browser)
-const container = document.getElementById('qr-container');
-if (container) {
-  // Remove any existing content before appending the QR code
-  qrCode.append(container, { clearContainer: true });
-}
-
-// Or get SVG string (Browser or Node.js)
-qrCode.serialize().then(svgString => {
-  if (svgString) {
-    console.log('QR Code SVG:', svgString);
-    // In Node.js, you might save this string to a file
-    // require('fs').writeFileSync('qrcode.svg', svgString);
-  }
-});
+  cornersSquareOptions: { type: 'rounded', color: '#6d28d9' },
+  cornersDotOptions: { type: 'dot', color: '#db2777' }
+})
 ```
 
-## ⚙️ Key Options Overview
+## Features
 
-| Option                 | Description                                      | Example Value        |
-| :--------------------- | :----------------------------------------------- | :------------------- |
-| `data`                 | **Required.** The content to encode.             | `'Your URL here'`    |
-| `shape`                | Overall shape (`'square'` or `'circle'`).        | `'circle'`           |
-| `width`                | QR code width (pixels/CSS units). Ignored when `isResponsive: true`. | `300` or `'20rem'`   |
-| `height`               | QR code height (pixels/CSS units). Ignored when `isResponsive: true`. | `300` or `'20rem'`   |
-| `margin`               | Quiet zone around the QR code (pixels).          | `10`                 |
-| `isResponsive`         | Makes SVG responsive (100% width/height), ignoring `width`/`height`. | `true`               |
-| `qrOptions.errorCorrectionLevel` | Error correction (`'L'`, `'M'`, `'Q'`, `'H'`). | `'H'`                |
-| `dotsOptions.type`     | Shape of the data dots (e.g., `rounded`, `dot`). | `'rounded'`          |
-| `dotsOptions.color`    | Color of the data dots.                          | `'#ff5733'`          |
-| `dotsOptions.gradient` | Gradient for dots (see [Gradients](#gradients)). | `{ type: 'linear', ... }` |
-| `cornersSquareOptions` | Style for the large corner squares.              | `{ type: 'dot', color: '#00ff00' }` |
-| `cornersDotOptions`    | Style for the small dots inside corners.         | `{ type: 'square', color: '#ffffff' }` |
-| `backgroundOptions`    | Background style (color, roundness, gradient).   | `{ color: '#f0f0f0', round: 0.2 }` |
-| `image`                | URL/Buffer/Blob of image to embed.               | `'logo.png'`         |
-| `imageOptions`         | Options for the embedded image (size, margin).   | `{ imageSize: 0.3, margin: 2 }` |
-| `borderOptions`        | Options for decorative borders.     | `{ hasBorder: true, thickness: 20, ... }` |
-| `SettingsOptions`      | Comprehensive object for `setSettings`/`useSettings`. | `{ templateId: '...', data: '...', ...}` |
+- **Shapes** · 14 kinds of dots, 6 outer and 7 inner corner styles, square or round codes.
+- **Colors and gradients** · solid, linear or radial, for the dots, corners and background.
+- **Logos** · in the middle, on top or as the background, from a web address, a file or a data URL.
+- **Frames** · any thickness and roundness, extra lines inside and outside, and text or images on each side.
+- **Templates and styles** · ready-made designs, or your own defaults for every code you make.
+- **Downloads** · SVG, PNG, JPEG and WebP in the browser.
+- **Scan check** · let the library read the finished code before you print it.
+- **TypeScript** · types for every option.
 
-#### For a full list of options and detailed explanations of `SettingsOptions`, `setData`, `setOptions`, and their builder counterparts, see the [API Reference Guide](https://qr-platform.github.io/qr-code.js/docs/api-reference-guide.html) and [Usage Guide](https://qr-platform.github.io/qr-code.js/docs/usage-guide.html).
+## Common tasks
 
-## 🎨 Examples
+### Add a frame with text
 
-Explore various configurations:
-
-* #### [Basic Examples](https://qr-platform.github.io/qr-code.js/docs/examples.html) Get started with common use cases.
-* #### [Advanced Examples](https://qr-platform.github.io/qr-code.js/docs/advanced-examples.html) Dive deep into customization possibilities. 
-
-## 🖥️ Node.js Usage
-
-QRCode.js works in Node.js for server-side generation.
-
-```typescript
-import { QRCodeJs, Options } from '@qr-platform/qr-code.js/node'; // Note the '/node' import
-import fs from 'fs';
-
-const options: Options = {
-  data: 'https://example.com/from-node',
-  dotsOptions: {
-    color: '#8A2BE2' // BlueViolet
+```js
+new QRCodeJs({
+  data: 'https://example.com',
+  borderOptions: {
+    hasBorder: true,
+    thickness: 60,
+    noBorderThickness: 16,
+    radius: '12%',
+    color: '#1e3a8a',
+    decorations: {
+      top: { disabled: true },
+      left: { disabled: true },
+      right: { disabled: true },
+      bottom: {
+        enableText: true,
+        value: 'SCAN ME',
+        style: { fontColor: '#ffffff', fontSize: 30, fontWeight: 'bold' }
+      }
+    }
   }
-};
-
-const qrCode = new QRCodeJs(options);
-
-qrCode.serialize().then(svgString => {
-  if (svgString) {
-    fs.writeFileSync('qrcode-node.svg', svgString);
-    console.log('QR Code saved to qrcode-node.svg');
-  }
-});
+})
 ```
 
-**Key Differences:**
-*   Import from `@qr-platform/qr-code.js/node`.
-*   Methods requiring a DOM like `append()` or `download()` are not available. Use `serialize()` to get the SVG string.
-*   **Peer Dependencies:** You must install the required `peerDependencies` for Node.js functionality. 
-  
-    Install automatically using npx:
-     ```bash 
-     npx i-peers
-    ```
-    Install manually using npm:
-    ````bash
-     npm i @xmldom/xmldom @undecaf/zbar-wasm image-size jose jimp @resvg/resvg-js file-type
-     ````
+### Add a logo
 
-## 📚 Documentation
+```js
+new QRCodeJs({
+  data: 'https://example.com',
+  image: 'https://example.com/logo.png',
+  imageOptions: { imageSize: 0.35 },
+  qrOptions: { errorCorrectionLevel: 'H' }
+})
+```
 
-*   **[Full Documentation](./docs/documentation.md)**: The main guide covering all features, options, and concepts.
-*   **[API Reference](./docs/api-reference-guide.md)**: Detailed reference for all classes, methods, and types.
-*   **[Usage Guide](./docs/usage-guide.md)**: Practical examples and explanations for common use cases.
-*   **[Basic Examples](./docs/examples.md)**: Simple examples to get started quickly.
-*   **[Advanced Examples](./docs/advanced-examples.md)**: Demonstrations of complex configurations and feature combinations.
-*   **[Commercial Use](./docs/commercial-use.md)**: Information for commercial use of QRCode.js library.
+`errorCorrectionLevel: 'H'` keeps the code easy to scan with a logo on it.
 
-## 📜 License and Support
+### Download it
 
-QRCode.js by QR-Platform is **free** for personal projects, open-source projects, or general non-commercial use. For commercial use, a license is required.
+```js
+await qrCode.download({ name: 'my-qr-code', extension: 'png' })
+```
 
-See the full license at LICENSE.md for more information. For commercial licenses, including full source code and support, contact qr.platform.com@gmail.com.
+### Check that it scans
+
+```js
+const result = await qrCode.validateScanning()
+
+console.log(result.isValid, result.data)
+```
+
+### Change it later
+
+```js
+await qrCode.update({ data: 'https://example.com/new' })
+```
+
+## Main options
+
+| Option | What it does | Example |
+| --- | --- | --- |
+| `data` | The content. The only option you need | `'https://example.com'` |
+| `shape` | `square` or `circle` | `'circle'` |
+| `margin` | Empty space around the code | `10` |
+| `isResponsive` | Fills the space it is placed in | `true` |
+| `width`, `height` | Fixed size, when it is not responsive | `300` |
+| `dotsOptions` | Shape, color or gradient of the dots | `{ type: 'rounded', color: '#1e3a8a' }` |
+| `cornersSquareOptions` | The outer part of the three corners | `{ type: 'rounded' }` |
+| `cornersDotOptions` | The inner part of the three corners | `{ type: 'dot' }` |
+| `backgroundOptions` | Color, gradient and roundness | `{ color: '#ffffff', round: 0.2 }` |
+| `image`, `imageOptions` | Logo, its size and position | `{ imageSize: 0.35 }` |
+| `borderOptions` | Frame, its text and extra lines | `{ hasBorder: true, thickness: 60 }` |
+| `qrOptions` | How much damage the code can take: `L`, `M`, `Q` or `H` | `{ errorCorrectionLevel: 'H' }` |
+
+The [API reference](https://qr-platform.github.io/qr-code.js/docs/api-reference-guide.html) has all of them.
+
+## On the server
+
+Import from `/node` and use `serialize()` to get the SVG:
+
+```js
+import { writeFileSync } from 'node:fs'
+import { QRCodeJs } from '@qr-platform/qr-code.js/node'
+
+const qrCode = new QRCodeJs({ data: 'https://example.com' })
+
+writeFileSync('qr-code.svg', await qrCode.serialize())
+```
+
+Node.js needs a few more packages:
+
+```bash
+npm install @xmldom/xmldom @undecaf/zbar-wasm image-size jose jimp @resvg/resvg-js file-type
+```
+
+`append()` and `download()` need a browser.
+
+## Documentation
+
+- **[Documentation](https://qr-platform.github.io/qr-code.js/docs/documentation.html)** · all features and ideas in one place
+- **[Usage guide](https://qr-platform.github.io/qr-code.js/docs/usage-guide.html)** · common tasks, step by step
+- **[Examples](https://qr-platform.github.io/qr-code.js/docs/examples.html)** and **[advanced examples](https://qr-platform.github.io/qr-code.js/docs/advanced-examples.html)** · code to copy
+- **[API reference](https://qr-platform.github.io/qr-code.js/docs/api-reference-guide.html)** · every class, method and type
+
+Found a problem or missing something? [Open an issue](https://github.com/qr-platform/qr-code.js/issues).
+
+## License and credits
+
+QRCode.js is free and open source under the [MIT license](https://github.com/qr-platform/qr-code.js/blob/main/LICENSE.md), also for commercial projects.
+
+It is based on [qr-code-styling](https://github.com/kozakdenys/qr-code-styling) by Denys Kozak, its [Liquid-JS version](https://github.com/Liquid-JS/qr-code-styling), and [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) by Kazuhiko Arase. The scan check uses [ZXing](https://github.com/zxing-js/library) (Apache-2.0) and [ZBar](https://github.com/undecaf/zbar-wasm) (LGPL-2.1-or-later).
+
+Their licenses are in [THIRD-PARTY-LICENSES.md](https://github.com/qr-platform/qr-code.js/blob/main/THIRD-PARTY-LICENSES.md). Thank you to everyone who worked on them.

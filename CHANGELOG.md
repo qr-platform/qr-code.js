@@ -1,5 +1,27 @@
 # @qr-platform/qr-code-js
 
+## 0.20.16
+
+### Patch Changes
+
+- License: QRCode.js is now open source under the MIT license. `THIRD-PARTY-LICENSES.md` lists the work of others that it is based on or includes
+- Logos: an image from a web address is loaded once and is always part of the drawing, also in downloads and when its server does not allow other sites
+- Inner corners: the `square` type is exactly 3 by 3 dots. It was 2.45 dots wide, so the space around it was too wide
+- Borders: a background gradient fills the area inside the border exactly and stays centered on the QR code, also when some sides are off
+
+## 0.20.15
+
+### Patch Changes
+
+- Border sides and labels:
+
+  - `noBorderThickness` is used for the size of the drawing, also when it is `0`. It was always a quarter of `thickness`
+  - Curved labels stay in the middle of their side when the bottom side and one other side are off
+  - Image decorations are centered on their side and fitted to the border thickness
+  - The corners of the inner area no longer stick out of a rounded border
+  - Labels are exactly in the middle between the outer and the inner border line
+  - No more negative corner radius in the SVG and no negative sizes when some sides are thin
+
 ## 0.20.14
 
 ### Patch Changes

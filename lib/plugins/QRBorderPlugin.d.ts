@@ -29,7 +29,7 @@ type QRBorderPluginFn = (options: BorderOptions) => (svgElement: SVGElement, set
     [key in Position]: number;
 }, bordersInner: {
     [key in Position]: number;
-}, noBorderThickness: number) => void;
+}) => void;
 export declare const isBorderSideEnabled: (options: BorderOptions, position: Position) => boolean;
 declare const QRBorderPlugin: QRBorderPluginFn;
 export { QRBorderPlugin };
